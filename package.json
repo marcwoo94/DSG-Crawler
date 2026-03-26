@@ -1,0 +1,15 @@
+{
+  "name": "internal-tool-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for internal product tool generating TypeScript output",
+  "main": "scrape_products.js",
+  "scripts": {
+    "scrape": "node \"mockProducts (eCode Only).ts\"",
+    "variants": "node generateVariants.mjs",
+    "start": "npm run scrape && npm run variants"
+  },
+  "dependencies": {
+    "puppeteer": "^23.0.0"
+  },
+  "type": "module"
+}
